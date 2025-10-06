@@ -76,7 +76,7 @@ The system consists of the following components:
 | **User Service** | Manages user registration, login, and profiles |
 | **Activity Service** | Handles activity tracking and workout logs |
 | **AI Recommendation Service** | Generates personalized workouts via Gemini API |
-| **Progress Service** | Monitors progress and stores performance history |
+| **Gateway Service Acts** |  as a single entry point for routing requests to various microservices |
 | **Config Server** | Centralized configuration for all services |
 | **Eureka Server** | Service registration and discovery |
 

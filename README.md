@@ -1,4 +1,4 @@
-# FitTrack-AI: AI-Powered Fitness & Workout Management  
+# FitTrack-AI: AI-Powered Fitness
 
 ![Java](https://img.shields.io/badge/Java-17%2B-orange?logo=java)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-Microservices-green?logo=springboot)
